@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**kevkies31/kevkies31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi there, I'm Kevin 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Aspiring Software Engineer | IT Student | Future Game Developer
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Bachelor of Science in Information Technology
+- 🌱 Currently learning full-stack development
+- 🚀 Building practical and meaningful applications
+- 🎮 Interested in software engineering and game development
+- 🎯 Improving my programming and problem-solving skills
+
+## 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,firebase,mysql,git,github,vscode,vercel&perline=5" />
+</p>
+
+## 🚀 Featured Projects
+
+### P.A.T.R.O.N.
+Police Asset Tracking, Registration & Operations Network.
+
+A capstone project using PHP, JavaScript, and Firebase.
+
+### [Personal Portfolio](https://github.com/kevkies31/Portfolio-new)
+My personal developer portfolio website.
+
+### [Studysys](https://github.com/kevkies31/Studysys)
+A PHP development project.
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kevkies31&theme=github-dark&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
