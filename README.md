@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi there, I'm Kevin 👋</h1>
+<h1 align="center">Hi there, I'm Curt Kevin 👋</h1>
 
 <p align="center">
   Aspiring Software Engineer | IT Student | Future Game Developer
