@@ -2,7 +2,7 @@
 <h1 align="center">Hi there, I'm Curt Kevin 👋</h1>
 
 <p align="center">
-  Aspiring Software Engineer | IT Student | Future Game Developer
+  Aspiring Software Engineer | IT Student | Future Game Developer | AGENTIC
 </p>
 
 ---
