@@ -37,7 +37,7 @@ A PHP development project.
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kevkies31&theme=github-dark&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=kevkies31&theme=github-dark&hide_border=true&timezone=Asia/Manila" />
 </p>
 
 ---
