@@ -17,11 +17,11 @@ I'm Curt Kevin, a BS Information Technology student and future software engineer
 | Area | Technologies |
 | :--- | :--- |
 | Frontend | HTML, CSS, JavaScript |
-| Backend &amp; data | PHP, Firebase, MySQL |
+| Backend &amp; data | PHP, Python, Firebase, MySQL |
 | Development &amp; deployment | Git, GitHub, VS Code, Vercel |
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,firebase,mysql,git,github,vscode,vercel&amp;perline=10" alt="Technology stack icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,firebase,mysql,git,github,vscode,vercel&amp;perline=11" alt="Technology stack icons" />
 </p>
 
 ## 02 — Selected projects
