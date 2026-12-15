@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Curt Kevin — Future Software Engineer" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Curt Kevin — Future Software Engineer and Game Developer" width="100%" />
 </p>
 
 ## Building ideas into reality.
 
-I'm Curt Kevin, a BS Information Technology student and future software engineer. I'm interested in building practical applications, exploring game development, and learning how agentic AI can support software development.
+I'm Curt Kevin, a BS Information Technology student and future software engineer and game developer. I'm interested in building practical applications, exploring game development, and learning how agentic AI can support software development.
 
 - **Learning:** Full-stack development and software engineering fundamentals
 - **Building:** Practical applications and academic projects
