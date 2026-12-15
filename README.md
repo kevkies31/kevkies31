@@ -1,47 +1,54 @@
-
-<h1 align="center">Hi there, I'm Curt Kevin 👋</h1>
-
 <p align="center">
-  Aspiring Software Engineer | IT Student | Future Game Developer | AGENTIC
+  <img src="./assets/profile-banner.svg" alt="Curt Kevin — Software engineering and game development" width="100%" />
 </p>
+
+## Building ideas into reality.
+
+I'm Curt Kevin, a BS Information Technology student and aspiring software engineer. I'm interested in building practical applications, exploring game development, and learning how agentic AI can support software development.
+
+- **Learning:** Full-stack development and software engineering fundamentals
+- **Building:** Practical applications and academic projects
+- **Exploring:** Game development and agentic AI
 
 ---
 
-## 👨‍💻 About Me
+## 01 — Technology stack
 
-- 🎓 Bachelor of Science in Information Technology
-- 🌱 Currently learning full-stack development
-- 🚀 Building practical and meaningful applications
-- 🎮 Interested in software engineering and game development
-- 🎯 Improving my programming and problem-solving skills
-
-## 🛠️ Technologies & Tools
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | HTML, CSS, JavaScript |
+| Backend &amp; data | PHP, Firebase, MySQL |
+| Development &amp; deployment | Git, GitHub, VS Code, Vercel |
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,firebase,mysql,git,github,vscode,vercel&perline=5" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,firebase,mysql,git,github,vscode,vercel&amp;perline=10" alt="Technology stack icons" />
 </p>
 
-## 🚀 Featured Projects
+## 02 — Selected projects
 
-### P.A.T.R.O.N.
-Police Asset Tracking, Registration & Operations Network.
+| Project | Overview | Technologies |
+| :--- | :--- | :--- |
+| **P.A.T.R.O.N.** | Police Asset Tracking, Registration &amp; Operations Network — capstone project | PHP · JavaScript · Firebase |
+| **[Personal Portfolio](https://github.com/kevkies31/Portfolio-new)** | Personal developer portfolio website | Web development |
+| **[Studysys](https://github.com/kevkies31/Studysys)** | PHP development project | PHP |
 
-A capstone project using PHP, JavaScript, and Firebase.
+## 03 — Current focus
 
-### [Personal Portfolio](https://github.com/kevkies31/Portfolio-new)
-My personal developer portfolio website.
+- Full-stack application development
+- Game development
+- AI-assisted development
+- Programming and problem-solving
 
-### [Studysys](https://github.com/kevkies31/Studysys)
-A PHP development project.
-
-## 📊 GitHub Activity
+## 04 — GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kevkies31&theme=github-dark&hide_border=true&timezone=Asia/Manila" />
+  <img src="https://streak-stats.demolab.com?user=kevkies31&amp;theme=github-dark&amp;hide_border=true&amp;ring=4de3bd&amp;fire=4de3bd&amp;currStreakLabel=4de3bd&amp;timezone=Asia%2FManila" alt="GitHub contribution streak" />
 </p>
 
 ---
 
 <p align="center">
-  <i>Always learning. Always building. Always improving.</i>
+  <sub>Always learning. Always building. Always improving.</sub>
+  <br />
+  <a href="https://github.com/kevkies31?tab=repositories">Explore my repositories</a>
 </p>
