@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Curt Kevin — Future Software Engineer and Game Developer" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Curt Kevin Cubian — Future Software Engineer and Game Developer" width="100%" />
 </p>
 
 ## Building ideas into reality.
